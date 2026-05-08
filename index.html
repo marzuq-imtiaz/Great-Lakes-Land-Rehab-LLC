@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Great Lakes Land Rehab LLC | Premium Michigan Landscaping & Preservation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Bormioli:wght@700&family=Libre+Cascadia:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #064e3b;
+            --secondary: #10b981;
+            --accent: #f59e0b;
+        }
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .serif { font-family: 'Libre Cascadia', serif; }
+        
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        
+        .hero-zoom {
+            background: linear-gradient(rgba(6, 78, 59, 0.6), rgba(6, 78, 59, 0.85)), 
+                        url('https://raw.githubusercontent.com/marzuq-imtiaz/Great-Lakes-Land-Rehab-LLC/refs/heads/main/landscapes.jpg') no-repeat center center/cover;
+            background-attachment: fixed;
+        }
+
+        .before-after-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 1.5rem;
+        }
+        
+        .image-label {
+            position: absolute;
+            bottom: 1rem;
+            left: 1rem;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(4px);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 0.5rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .service-img-card {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .service-img-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-slate-900">
+
+    <nav class="fixed w-full z-[100] transition-all duration-300 bg-white/80 backdrop-blur-xl border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex justify-between h-24 items-center">
+                <div class="flex flex-col">
+                    <span class="text-2xl font-black tracking-tighter text-emerald-900 leading-none">GREAT LAKES</span>
+                    <span class="text-[0.65rem] font-bold tracking-[0.4em] text-emerald-600 uppercase ml-0.5">Land Rehab LLC</span>
+                </div>
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="#transformations" class="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-emerald-700 transition">Transformations</a>
+                    <a href="#services" class="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-emerald-700 transition">Services</a>
+                    <a href="tel:+15174897418" class="bg-emerald-900 text-white px-7 py-3.5 rounded-full text-xs font-black uppercase tracking-widest hover:bg-emerald-800 transition shadow-xl shadow-emerald-900/20">
+                        +1 517-489-7418
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-zoom min-h-screen flex items-center pt-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full relative z-10">
+            <div class="max-w-4xl">
+                <div class="inline-block mb-6 py-2 px-4 rounded-full bg-emerald-400/10 border border-emerald-400/20 backdrop-blur-md">
+                    <p class="text-emerald-300 text-xs font-bold uppercase tracking-[0.2em] flex items-center">
+                        <span class="w-2 h-2 bg-emerald-400 rounded-full mr-2 animate-pulse"></span>
+                        Premium Land Preservation • Michigan
+                    </p>
+                </div>
+                <h1 class="serif text-5xl md:text-8xl text-white mb-8 leading-[1.1] tracking-tight">
+                    Reviving the <br/><span class="italic font-light text-emerald-300">Natural Majesty</span> of your land.
+                </h1>
+                <p class="text-lg md:text-xl text-emerald-50/80 mb-12 leading-relaxed max-w-2xl font-light">
+                    Elite property rehabilitation and landscaping services in Vermontville and across Michigan. We utilize heavy machinery and expert artistry to turn eyesores into masterpieces.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6">
+                    <a href="#transformations" class="group bg-white text-emerald-950 px-10 py-5 rounded-2xl font-bold text-sm uppercase tracking-widest hover:bg-emerald-50 transition flex items-center justify-center">
+                        View Transformations
+                        <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                    <a href="tel:+15174897418" class="bg-transparent border border-white/30 text-white px-10 py-5 rounded-2xl font-bold text-sm uppercase tracking-widest hover:bg-white/10 transition backdrop-blur-md text-center">
+                        Contact Expert
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-40">
+            <span class="text-[10px] text-white uppercase tracking-[0.4em] mb-4">Scroll</span>
+            <div class="w-[1px] h-12 bg-gradient-to-b from-white to-transparent"></div>
+        </div>
+    </header>
+
+    <section id="transformations" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+                <div class="max-w-2xl">
+                    <h2 class="serif text-4xl md:text-6xl text-slate-900 mb-6">The Art of <span class="text-emerald-700 italic">Transformation.</span></h2>
+                    <p class="text-slate-500 text-lg leading-relaxed">Words can't describe the difference—but our work speaks for itself. We take the most rundown landscapes and restore their original glory.</p>
+                </div>
+                <div class="bg-stone-100 px-6 py-4 rounded-2xl border border-stone-200">
+                    <span class="text-3xl font-black text-emerald-800">100%</span>
+                    <span class="text-[10px] block uppercase font-bold text-stone-500 tracking-widest">Satisfaction rate</span>
+                </div>
+            </div>
+
+            <!-- Transformation Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Case Study A -->
+                <div class="space-y-6 reveal">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="before-after-container aspect-[4/5]">
+                            <img src="https://raw.githubusercontent.com/marzuq-imtiaz/Great-Lakes-Land-Rehab-LLC/refs/heads/main/a-1.jpg" alt="Before" class="w-full h-full object-cover">
+                            <span class="image-label">Before</span>
+                        </div>
+                        <div class="before-after-container aspect-[4/5] shadow-2xl">
+                            <img src="https://raw.githubusercontent.com/marzuq-imtiaz/Great-Lakes-Land-Rehab-LLC/refs/heads/main/a-2.jpg" alt="After" class="w-full h-full object-cover">
+                            <span class="image-label !bg-emerald-600">After</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Total Landscape Rehab</h4>
+                        <p class="text-slate-500 italic font-light mt-1">Complete clearing and revitalization of a residential property.</p>
+                    </div>
+                </div>
+
+                <!-- Case Study B -->
+                <div class="space-y-6 reveal">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="before-after-container aspect-[4/5]">
+                            <img src="https://raw.githubusercontent.com/marzuq-imtiaz/Great-Lakes-Land-Rehab-LLC/refs/heads/main/b-1.jpg" alt="Before" class="w-full h-full object-cover">
+                            <span class="image-label">Before</span>
+                        </div>
+                        <div class="before-after-container aspect-[4/5] shadow-2xl">
+                            <img src="https://raw.githubusercontent.com/marzuq-imtiaz/Great-Lakes-Land-Rehab-LLC/refs/heads/main/b-2.jpg" alt="After" class="w-full h-full object-cover">
+                            <span class="image-label !bg-emerald-600">After</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-900">Overgrowth Remediation</h4>
+                        <p class="text-slate-500 italic font-light mt-1">Removing years of neglect to reveal the land's true potential.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-32 bg-emerald-950 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 pointer-events-none">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                    <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.1"/>
+                </pattern>
+                <rect width="100" height="100" fill="url(#grid)" />
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+            <div class="text-center mb-24">
+                <span class="text-emerald-400 font-bold uppercase tracking-[0.3em] text-xs">Our Expertise</span>
+                <h2 class="serif text-4xl md:text-6xl mt-4">Heavy Equipment. <span class="italic opacity-70">Masterful Finish.</span></h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Snow Removal -->
+                <div class="service-img-card group bg-emerald-900/50 rounded-[2rem] overflow-hidden border border-white/5 reveal">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://raw.githubusercontent.com/marzuq-imtiaz/Great-Lakes-Land-Rehab-LLC/refs/heads/main/snow.jpg" alt="Snow Removal" class="w-full h-full object-cover transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-emerald-950 to-transparent opacity-60"></div>
+                        <div class="absolute bottom-6 left-6">
+                             <div class="w-12 h-12 bg-white/10 backdrop-blur-md rounded-xl flex items-center justify-center border border-white/20">
+                                <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                             </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Snow Removal</h3>
+                        <p class="text-emerald-100/60 leading-relaxed">From heavy skidsteer work to property plugging management, we keep you moving during Michigan's toughest winters.</p>
+                    </div>
+                </div>
+
+                <!-- Scrap/Debris -->
+                <div class="service-img-card group bg-emerald-900/50 rounded-[2rem] overflow-hidden border border-white/5 lg:translate-y-12 reveal">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://raw.githubusercontent.com/marzuq-imtiaz/Great-Lakes-Land-Rehab-LLC/refs/heads/main/junk-metal-removal.jpg" alt="Junk Removal" class="w-full h-full object-cover transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-emerald-950 to-transparent opacity-60"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <div class="w-12 h-12 bg-white/10 backdrop-blur-md rounded-xl flex items-center justify-center border border-white/20">
+                                <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Property Preservation</h3>
+                        <p class="text-emerald-100/60 leading-relaxed">Full land clearing, debris & scrap removal, and much more. We clean up what others leave behind to maintain your value.</p>
+                    </div>
+                </div>
+
+                <!-- Tree Removal -->
+                <div class="service-img-card group bg-emerald-900/50 rounded-[2rem] overflow-hidden border border-white/5 reveal">
+                    <div class="h-64 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=1000" alt="Tree Services" class="w-full h-full object-cover transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-emerald-950 to-transparent opacity-60"></div>
+                        <div class="absolute bottom-6 left-6">
+                            <div class="w-12 h-12 bg-white/10 backdrop-blur-md rounded-xl flex items-center justify-center border border-white/20">
+                                <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4">Tree & Boom Services</h3>
+                        <p class="text-emerald-100/60 leading-relaxed">Certified arborists, experienced climbers, and boom lifts for hazardous removals and precision tree care at any height.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Footer-style CTA in Service Section -->
+            <div class="mt-32 pt-16 border-t border-white/10 text-center reveal">
+                <p class="serif text-2xl italic mb-4">"You Grow it—We Cut it!!"</p>
+                <p class="text-emerald-400 font-bold text-sm tracking-widest uppercase">Professional Lawn Care & Maintenance</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="bg-white rounded-[3rem] p-8 md:p-16 shadow-2xl border border-stone-200 overflow-hidden relative">
+                <div class="grid lg:grid-cols-2 gap-16 relative z-10">
+                    <div>
+                        <h2 class="serif text-4xl md:text-5xl text-slate-900 mb-8">Ready to restore your <br/><span class="text-emerald-800">property's value?</span></h2>
+                        <div class="space-y-8">
+                            <div class="flex items-center space-x-6">
+                                <div class="w-14 h-14 bg-emerald-50 text-emerald-700 rounded-2xl flex items-center justify-center">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-stone-400 uppercase tracking-widest">Base of Operations</p>
+                                    <p class="text-lg font-bold">Vermontville, MI, United States</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-6">
+                                <div class="w-14 h-14 bg-emerald-50 text-emerald-700 rounded-2xl flex items-center justify-center">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-stone-400 uppercase tracking-widest">Availability</p>
+                                    <p class="text-lg font-bold">Always Open • 24/7 Service</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-emerald-950 text-white rounded-[2rem] p-10 flex flex-col justify-center items-center text-center shadow-xl">
+                        <span class="text-emerald-400 text-xs font-black uppercase tracking-[0.3em] mb-6">Direct Line</span>
+                        <a href="tel:+15174897418" class="text-3xl md:text-5xl font-black mb-8 hover:text-emerald-300 transition tracking-tighter">
+                            +1 517-489-7418
+                        </a>
+                        <p class="text-emerald-200/60 font-light text-sm max-w-xs mx-auto mb-8">
+                            Call now to speak with our rehabilitation specialist. Estimates provided across Michigan.
+                        </p>
+                        <div class="w-full h-[1px] bg-white/10 mb-8"></div>
+                        <p class="text-[10px] uppercase font-bold tracking-[0.4em] text-white/40">Serving All of Michigan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white py-16 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center text-stone-400 text-sm">
+            <div class="mb-8 md:mb-0">
+                <span class="text-emerald-950 font-black text-xl tracking-tighter uppercase">Great Lakes Land Rehab LLC</span>
+                <p class="mt-2">© 2024 Premium Property Solutions. Fully Licensed & Insured.</p>
+            </div>
+            <div class="flex space-x-12 font-bold uppercase tracking-widest text-[10px]">
+                <a href="#transformations" class="hover:text-emerald-700 transition">Gallery</a>
+                <a href="#services" class="hover:text-emerald-700 transition">Services</a>
+                <a href="tel:+15174897418" class="text-emerald-800">Call Now</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>
